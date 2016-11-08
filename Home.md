@@ -40,3 +40,11 @@ The `sed` part removes the description
  * `sphere_aggregate-test` -- Test application for sphere aggregates
  * `taskspawntest` -- Application for measuring the overhead of spawning a thread, and wait for it to finish
  * `xytabtest` -- Test application demonstrating how to load a two-column table into a probability distribution
+
+# File formats
+
+* Graph files `*.flake` are processed by `snowflake_generate`
+* Prototype files `*.ice` contains mesh representation of aggregates. Used by snowflake_*
+* Sphere aggregate files is the primary output of the graupel generator.
+
+For efficiency, sphere aggregate files and prototype files have their own tools.
