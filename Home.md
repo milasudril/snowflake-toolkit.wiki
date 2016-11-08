@@ -47,4 +47,4 @@ The `sed` part removes the description
 * Prototype files `*.ice` contains mesh representation of aggregates. Used by snowflake_*
 * Sphere aggregate files is the primary output of the graupel generator.
 
-For efficiency, sphere aggregate files and prototype files have their own tools.
+For efficiency, sphere aggregate files and prototype files have their own set of  tools.
