@@ -19,7 +19,7 @@ This is a list of all MATLAB/Octave frontend functions. More information about t
 
 #Standalone programs
 
-This is a list of standalone programs within the package. All executables can be found through the command
+This is a list of standalone programs within the package. With Maike version 0.9 or later, all executables can be found through the command
 
     maike --list-leaf-targets 2>/dev/null | grep -- '-- [A-Z]' | sed 's/ \* \([0-9a-z_-/]*\) --.*/\1/'
 
