@@ -19,11 +19,11 @@ This is a list of all MATLAB/Octave frontend functions. More information about t
 
 #Standalone programs
 
-This is a list of standalone programs within the package. With Maike version 0.9 or later, all executables can be found through the command
+This is a list of standalone programs within the package. All programs accept the `--help` option With Maike version 0.9 or later, all executables can be found through the command
 
     maike --list-leaf-targets 2>/dev/null | grep -- '-- [A-Z]' | sed 's/ \* \([0-9a-z_-/]*\) --.*/\1/'
 
-The `sed` part removes the description
+The `sed` part removes the description.
 
  * `addaview` -- ADDA point cloud visualizer
  * `ctrlctest` -- Test application for CtrlCHandler or SIGINT capture
