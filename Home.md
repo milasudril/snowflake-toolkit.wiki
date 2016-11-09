@@ -12,6 +12,7 @@ This is a list of all MATLAB/Octave frontend functions. More information about t
 * `function vols=ice_load(source,exepath,exename)` -- Loads mesh geometry
 * `function coords=mesh_rasterize(ice_file,grid,output_file,exepath,exename)` --Mesh rasterizer
 * `function coords=mesh_rasterize_2(ice_file,N,ratio,output_file,exepath,exename)` -- Alternative mesh rasterizer
+* `function img=mesh_shadow(ice_file,alpha,beta,gamma,exepath,exename)` -- Mesh shadow renderer
 * `function choice=prototypechoice_create(prototype,probability,deformations)` -- Creates a prototype choice record
 * `function prototypechoices_write(file,choices)` -- Stores the prototype choices to file
 * `function coords=mesh_rasterize(aggregate,grid,output_file,exepath,exename)` -- Sphere aggregate rasterizer
