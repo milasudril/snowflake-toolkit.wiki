@@ -2,7 +2,7 @@
 
 This is a list of all MATLAB/Octave frontend functions. More information about these functions can be obtained through the `help` command.
 
-* `function [img,res]=mesh_shadow(points,alpha,beta,gamma,exepath,exename)` -- ADDA file shadow renderer
+* `function [img,res]=adda_shadow(points,alpha,beta,gamma,exepath,exename)` -- ADDA file shadow renderer
 * `function addaview(points,exedir)` -- visualize a point cloud
 * `function [frame_data,N_rows]=frame_data_load(basedir)` -- Loads information about frame data generated during aggregate simulation
 * `function [data,N_rows]=aggregates_frame_load_last(basedir)` -- Loads statistics from the last frame
