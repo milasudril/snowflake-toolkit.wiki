@@ -32,6 +32,7 @@ The `sed` part removes the description.
  * `datadumptestread` -- Test application for DataDump (Read)
  * `graupel_generate2` -- Graupel generator
  * `mergetest` -- Test application demonstrating how to merge particles
+ * `mesh_shadow` -- Mesh shadow renderer
  * `prototypechoices_test` -- Test application demonstrating how to load, and store PrototypeChoices
  * `snowflake_generate` -- Snowflake graph assembler
  * `snowflake_simulate` -- Aggregate generator first version (historical?)
