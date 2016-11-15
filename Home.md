@@ -52,3 +52,10 @@ The `sed` part removes the description.
 * Sphere aggregate files is the primary output of the graupel generator.
 
 For efficiency, sphere aggregate files and prototype files have their own set of  tools.
+
+
+# A note on rate parameters in the aggregate generator
+
+ * The `meltrate` constant has the dimension L<sup>3</sup>. This is because the model assumes that the probability of melting an aggregate is proportional to 1/V, where V is the volume. eqn (3.6) in the Master's thesis.
+
+ * The `droprate` constant has the dimension L<sup>-1/2</sup>. This comes from the drag formula, with the drag coefficient set to 1. See  eqn (3.5) and eqn (3.9) in the Master's thesis.
