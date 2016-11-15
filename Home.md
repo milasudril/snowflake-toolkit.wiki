@@ -25,7 +25,7 @@ This is a list of standalone programs within the package. All programs accept th
 
     maike --list-leaf-targets 2>/dev/null | grep -- '-- [A-Z]' | sed 's/ \* \([0-9a-z_-/]*\) --.*/\1/'
 
-The `sed` part removes the description.
+within the code directory. The `sed` part removes the description.
 
  * `adda_shadow` -- ADDA file shadow renderer
  * `addaview` -- ADDA point cloud visualizer
